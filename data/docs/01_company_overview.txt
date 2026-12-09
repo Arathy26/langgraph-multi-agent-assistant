@@ -1,0 +1,5 @@
+Lumora Robotics is a fictional robotics company founded in 2019 in Kochi, India. The company builds two products. Kera is a warehouse robot that moves shelves and packages. Nira is an inspection drone that checks factory equipment and rooftops.
+
+Lumora Robotics has two offices. The headquarters is in Kochi, and the second office is in Pune. The Chief Technology Officer is Vikram Shah. Vikram Shah reports to the founder and Chief Executive Officer, Meera Pillai.
+
+The company has three engineering teams: the Navigation team, the Perception team and the Cloud Platform team. All three team leads report to Vikram Shah.

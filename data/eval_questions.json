@@ -1,0 +1,20 @@
+[
+  {"id": "q01", "question": "Who is the Chief Technology Officer?", "expected": ["Vikram Shah"], "needs_calculation": false},
+  {"id": "q02", "question": "Who does the CTO report to?", "expected": ["Meera Pillai"], "needs_calculation": false},
+  {"id": "q03", "question": "Which office does the Perception team work from?", "expected": ["Pune"], "needs_calculation": false},
+  {"id": "q04", "question": "Who leads the team that runs Fleet Hub?", "expected": ["Priya Nair"], "needs_calculation": false},
+  {"id": "q05", "question": "Which vendor supplies the LiDAR sensors?", "expected": ["Skyline Sensors"], "needs_calculation": false},
+  {"id": "q06", "question": "Who fixed the problem in INC-101?", "expected": ["Priya Nair", "Karthik Iyer"], "needs_calculation": false},
+  {"id": "q07", "question": "Who approved the retrained obstacle detection model?", "expected": ["Rohan Das"], "needs_calculation": false},
+  {"id": "q08", "question": "Why did the obstacle detection model produce false alarms in INC-102?", "expected": ["low light"], "needs_calculation": false},
+  {"id": "q09", "question": "Which project depends on the obstacle detection model built by the Perception team?", "expected": ["Kera-2"], "needs_calculation": false},
+  {"id": "q10", "question": "Who owns the rule that every Fleet Hub database migration needs a second engineer's review?", "expected": ["Priya Nair"], "needs_calculation": false},
+  {"id": "q11", "question": "Which teams report to the CTO, and in which city does each one work?", "expected": ["Navigation", "Perception", "Cloud Platform", "Kochi", "Pune"], "needs_calculation": false},
+  {"id": "q12", "question": "How many years passed between the founding of Lumora Robotics and 2026?", "expected": ["7 years|seven years"], "needs_calculation": true},
+  {"id": "q13", "question": "How many days passed between incident INC-101 and incident INC-102?", "expected": ["21 days|twenty-one days|twenty one days"], "needs_calculation": true},
+  {"id": "q14", "question": "How many years had Karthik Iyer been at Lumora Robotics by 2026?", "expected": ["4 years|four years"], "needs_calculation": true},
+  {"id": "q15", "question": "How long was Fleet Hub offline in INC-101, and what caused it?", "expected": ["three hours|3 hours", "migration"], "needs_calculation": false},
+  {"id": "q16", "question": "What is Priya Nair's salary?", "expected": ["do not have enough information"], "needs_calculation": false},
+  {"id": "q17", "question": "When was Fleet Hub first launched?", "expected": ["do not have enough information"], "needs_calculation": false},
+  {"id": "q18", "question": "Which cloud provider does Fleet Hub run on?", "expected": ["do not have enough information"], "needs_calculation": false}
+]

@@ -1,0 +1,7 @@
+Anita Menon is the Navigation team lead. She has eight years of experience in robotics. Her main skills are C++, ROS and path planning. She mentors Karthik Iyer.
+
+Karthik Iyer is a Navigation engineer who joined Lumora Robotics in 2022. His main skills are C++ and Python. He works on Project Kera-2 and often helps the Cloud Platform team with Fleet Hub data.
+
+Sneha Kulkarni is a machine learning engineer in the Perception team. Her main skills are Python, PyTorch and OpenCV. She works on Project Nira-Vision and also supports the obstacle detection model that Project Kera-2 depends on.
+
+Arjun Verma is a backend engineer in the Cloud Platform team. His main skills are Go, PostgreSQL and Kubernetes. He maintains the Fleet Hub database.

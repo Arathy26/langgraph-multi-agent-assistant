@@ -1,0 +1,5 @@
+Project Kera-2 is the next version of the Kera warehouse robot navigation system. Anita Menon leads Project Kera-2. The project uses LiDAR sensors bought from the vendor Skyline Sensors. Project Kera-2 depends on the obstacle detection model built by the Perception team. The project also sends its test results to Fleet Hub.
+
+Project Nira-Vision upgrades the camera system of the Nira inspection drone. Rohan Das leads Project Nira-Vision. Sneha Kulkarni trains the detection models with PyTorch, and the team uses OpenCV for image processing. Project Nira-Vision stores its flight logs in Fleet Hub.
+
+Fleet Hub is owned by the Cloud Platform team. Both Project Kera-2 and Project Nira-Vision depend on Fleet Hub.

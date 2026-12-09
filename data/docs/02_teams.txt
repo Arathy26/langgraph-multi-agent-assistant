@@ -1,0 +1,5 @@
+The Navigation team is led by Anita Menon and works from the Kochi office. The team builds the path planning software for the Kera warehouse robot. Karthik Iyer and Divya Raman are engineers in the Navigation team.
+
+The Perception team is led by Rohan Das and works from the Pune office. The team builds the computer vision models that detect obstacles and equipment. Sneha Kulkarni is a machine learning engineer in the Perception team. Rohan Das reports to Vikram Shah.
+
+The Cloud Platform team is led by Priya Nair and works from the Kochi office. The team runs Fleet Hub, the cloud service that monitors every robot and drone. Arjun Verma is a backend engineer in the Cloud Platform team. Priya Nair reports to Vikram Shah.

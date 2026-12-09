@@ -1,0 +1,5 @@
+Incident report INC-101: On 12 September 2026, Fleet Hub went offline for three hours. The cause was a failed database migration run by Arjun Verma. The outage stopped Project Kera-2 from uploading its test results and delayed a Navigation team field test. Priya Nair and Karthik Iyer fixed the problem by rolling back the migration.
+
+Incident report INC-102: On 3 October 2026, the obstacle detection model produced false alarms during a Project Kera-2 test in a warehouse. Sneha Kulkarni found that the training data contained too few images taken in low light. The Perception team retrained the model, and Rohan Das approved the new version.
+
+After INC-101, the Cloud Platform team decided that every Fleet Hub database migration needs a review by a second engineer. Priya Nair owns this rule.
